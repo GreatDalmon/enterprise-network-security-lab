@@ -1,6 +1,5 @@
 # Enterprise Network & Security Lab
 
-**Author:** Okedele Abdulsamad
 **Platform:** Cisco Packet Tracer  
 **Project status:** Completed network implementation and security hardening (v3.1)
 

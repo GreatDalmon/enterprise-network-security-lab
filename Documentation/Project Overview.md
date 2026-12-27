@@ -81,6 +81,17 @@ The final aim is to build a realistic, fully documented enterprise environment t
 - ACL implemented to block direct HR ↔ Sales traffic
 - Security and connectivity testing completed
 
+### ✅ Phase 3.1 — Security Audit Remediation
+
+- Configuration audit performed against the Day 3 security build
+- Corrected DHCP scope misconfiguration on the infrastructure server
+- Hardened trunk links (explicit trunk mode, consistent native VLAN, restricted allowed-VLAN lists)
+- Closed an unauthenticated VTY range (`vty 5 15`) on all switches
+- Restricted remote device management to the IT subnet via standard ACL
+- Removed an unused routing process and a default FTP account
+- Disabled unused server services (TFTP, plain HTTP)
+- Device credentials reset following a lockout/password-recovery exercise
+
 ### 🔄 Next Phase
 
 - Prepare the controlled cybersecurity lab

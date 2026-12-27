@@ -181,7 +181,7 @@ Passwords, plaintext credentials and usable secret values are intentionally excl
 
 ## Author
 
-**Okedele Abdulsamad (Samad)**  
+**Okedele Abdulsamad**  
 Computer Engineering undergraduate | Aspiring Cybersecurity Professional  
 GitHub: [@GreatDalmon](https://github.com/GreatDalmon)
 

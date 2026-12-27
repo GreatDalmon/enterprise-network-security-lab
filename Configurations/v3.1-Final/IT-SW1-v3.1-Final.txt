@@ -43,6 +43,7 @@ interface FastEthernet0/4
  switchport mode access
  switchport port-security
  switchport port-security mac-address sticky
+ switchport port-security violation restrict
  switchport port-security mac-address sticky 000C.8540.2854
  spanning-tree portfast
 !
